@@ -1,0 +1,64 @@
+/* Hallmark · genre: editorial · macrostructure: Bento Grid · theme: Garden · enrichment: none · nav: N1a · footer: Ft2 */
+:root {
+  /* Palette — Warm Agrarian Paper & Botanical Loam (OKLCH) */
+  --color-paper:        oklch(97.2% 0.011 95);
+  --color-paper-2:      oklch(94.8% 0.014 95);
+  --color-surface:      oklch(98.5% 0.008 95);
+  --color-rule:         oklch(86.0% 0.016 95);
+  --color-rule-strong:  oklch(75.0% 0.020 95);
+  --color-neutral:      oklch(54.0% 0.018 110);
+  --color-muted:        oklch(42.0% 0.022 125);
+  --color-ink:          oklch(21.0% 0.026 145);
+
+  /* Single Accent — Leaf Green (< 5% viewport) */
+  --color-accent:       oklch(46.0% 0.135 148);
+  --color-accent-ink:   oklch(98.0% 0.008 95);
+  --color-accent-soft:  oklch(93.5% 0.032 148);
+  --color-focus:        oklch(48.0% 0.155 148);
+
+  /* Semantic Status Tokens (paired with icons & text, never colour-only) */
+  --color-exhaust:      oklch(47.0% 0.125 225);
+  --color-exhaust-soft: oklch(94.0% 0.028 225);
+  --color-recirc:       oklch(54.0% 0.135 72);
+  --color-recirc-soft:  oklch(95.0% 0.035 78);
+  --color-hold:         oklch(48.0% 0.130 28);
+  --color-hold-soft:    oklch(94.5% 0.026 28);
+
+  /* Typography (2+1 rule: Fraunces display, IBM Plex Sans body, IBM Plex Mono outlier) */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body:    "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* 4-pt Spacing Scale */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs:  0.75rem;
+  --space-sm:  1rem;
+  --space-md:  1.5rem;
+  --space-lg:  2rem;
+  --space-xl:  3rem;
+  --space-2xl: 4.5rem;
+
+  /* Type Scale (Major Third ~1.25) */
+  --text-xs:      0.75rem;
+  --text-sm:      0.875rem;
+  --text-base:    1rem;
+  --text-md:      1.125rem;
+  --text-lg:      1.375rem;
+  --text-xl:      1.75rem;
+  --text-2xl:     2.25rem;
+  --text-display: clamp(1.75rem, 2.5vw + 1rem, 2.75rem);
+
+  /* Radii & Rules */
+  --radius-card: 12px;
+  --radius-btn:  8px;
+  --radius-pill: 999px;
+  --rule-hair:   1px solid var(--color-rule);
+
+  /* Motion Canon */
+  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:     cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:    100ms;
+  --dur-short:   180ms;
+}

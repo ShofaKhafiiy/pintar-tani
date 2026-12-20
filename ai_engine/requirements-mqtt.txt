@@ -1,0 +1,3 @@
+# Opsional: hanya diperlukan untuk `run_ai_realtime.py --mode mqtt`.
+# Semua paket di sini gratis/open-source. Jalur default (sim/serial) tidak memakai ini.
+paho-mqtt>=2.0,<3

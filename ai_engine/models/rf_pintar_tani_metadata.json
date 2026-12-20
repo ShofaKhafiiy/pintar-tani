@@ -1,0 +1,30 @@
+{
+  "model_file": "rf_pintar_tani.joblib",
+  "urutan_fitur": [
+    "suhu_in",
+    "rh_in",
+    "suhu_out",
+    "rh_out",
+    "delta_rh",
+    "ldr_value",
+    "berat_gram"
+  ],
+  "kelas": [
+    "EXHAUST",
+    "HOLD",
+    "RECIRCULATE"
+  ],
+  "jumlah_data": 900,
+  "akurasi_holdout": 0.9667,
+  "akurasi_cv_mean": 0.9844,
+  "akurasi_cv_std": 0.0124,
+  "n_estimators": 100,
+  "max_depth": 10,
+  "random_state": 42,
+  "library": {
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  }
+}

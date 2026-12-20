@@ -1,0 +1,29 @@
+# Laravel & Node
+backend/.env
+backend/vendor/
+backend/node_modules/
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/storage/app/serial_command.json
+backend/storage/logs/*.log
+
+# Python AI Engine
+ai_engine/venv/
+ai_engine/__pycache__/
+ai_engine/.ipynb_checkpoints/
+*.pyc
+
+# Firmware Secrets
+firmware/main_pintar_tani/secrets.h
+
+# Temporary & Local Context Artifacts
+repomix-output.md
+repomix-output.xml
+SKILL.md
+references/
+.hallmark/
+.DS_Store
+
+# LibreOffice lock files
+.~lock.*#
