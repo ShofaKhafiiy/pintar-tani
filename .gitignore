@@ -25,5 +25,11 @@ references/
 .hallmark/
 .DS_Store
 
+# Dokumen internal & rekaman uji (tidak dipublikasikan)
+Laporan_Akhir_Pintar_Tani.docx
+Laporan_Akhir_Pintar_Tani.pdf
+Naskah_Video_Pintar_Tani.docx
+rekaman_pintar_tani_*.csv
+
 # LibreOffice lock files
 .~lock.*#
